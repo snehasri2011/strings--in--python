@@ -1,0 +1,29 @@
+#Basic string program
+app="This is my program"
+print(app)       #"This is my program"
+print(type(app)) #<class 'str'>
+
+#String Indexing
+
+text="python"
+print(text[0])   #p
+print(text[3])   #h
+print(text[-6])  #p
+print(text[5])   #n
+print(text[-1])  #n
+print(text[2])   #t
+print(text[-2])  #o
+#here len is a length of astring/text
+print(len(text)) #6
+
+#String slicing
+code="hello, python!"
+print(len(code))  #16
+print(code[0:5])  #"hello"
+print(code[7:13])  #"python"
+print(code[7:])   #"python!"
+print(code[:5])  #"hello"
+print(code[:])   #"hello, python!"
+print(code[::2])  #"hlo yhn"
+print(code[::-1])  #"!nohtyp ,olleh"
+print(code[-7:-1])  #"python"
